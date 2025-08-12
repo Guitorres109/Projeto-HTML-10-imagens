@@ -1,0 +1,12 @@
+    *{
+        background-color: black;
+        color:white;
+    }
+    .conteudo{
+        padding: 0;
+        display: flex;
+        
+    }
+    .conteudo img {
+        border-radius: 70%;
+    }
