@@ -1,11 +1,38 @@
     *{
-        background-color: black;
         color:white;
+        text-align: center;
     }
     .conteudo{
         padding: 0;
-        display: flex;
-        
+        display: flex; 
+    }
+    main{
+        background-image: url(poster);
+        background-repeat: no-repeat;      /* Evita que a imagem se repita */
+        background-size: cover;            /* Faz a imagem cobrir toda a tela */
+        background-position: center;   
+    }
+    main h1{
+        font-size: 60px;
+        bottom: 100px;
+        font-family: "Monsieur La Doulaise", cursive;
+        font-weight: 400;
+        font-style: normal;
+
+    }
+    p{
+        font-family: "TASA Explorer", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: weight;
+        font-style: normal;   
+    }
+    h3{
+        font-family: "TASA Explorer", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: weight;
+        font-style: normal;
+        border: 100px;
+        border-color: white;
     }
     .conteudo img {
         border-radius: 70%;

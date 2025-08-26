@@ -2,6 +2,9 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Zetta:wght@100..900&family=Monsieur+La+Doulaise&family=TASA+Explorer:wght@400..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/Style/style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -9,10 +12,18 @@
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
     <link rel="icon" href="assets/image/Star wars.png" type="image/png">
     <title>Star Wars - Melhores Cenas</title>
+    <style>
+        body{
+            background-image: url(assets/image/Espaço.webp);      /* Evita que a imagem se repita */           /* Faz a imagem cobrir toda a tela */
+            background-position: center;   
+            height: 5000px;
+        }
+    </style>
 </head>
 <body>
-    <h1>Melhores Cenas em Star Wars</h1>
-    <div class="Poster "><img src="assets/image/poster.jpg" alt="Poster Star Wars"></div>
+    <main>
+        <h1>Melhores Cenas em Star Wars</h1>
+    </main>
     
     <div class="Conteudo">
 
@@ -66,27 +77,4 @@
 
     </div>
 </body>
-<style>  
-    *{
-        background-color: black;
-        color:white;
-    }
-
-    h1{
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-        height: 90px;
-    }
-    .conteudo{
-        padding: 0;
-        display: flex;
-        align-items: center;
-    }
-
-    .conteudo h3{
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-    }
-    .conteudo img {
-        border-radius: 70%;
-    }
-</style>
 </html>
